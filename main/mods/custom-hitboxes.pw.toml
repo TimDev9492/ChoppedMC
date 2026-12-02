@@ -1,0 +1,13 @@
+name = "Custom Hitboxes"
+filename = "CustomHitboxes-3.0.0+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/y7bA0M36/versions/p1qmUlVa/CustomHitboxes-3.0.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "4ff37bfee8019458f46255a126620ec1cbdf279e7364edf1ccc5115dea52d1137cb8490f13cb86c459bf1b6be1d284725a3ab83076e32868e8c7de9f8ab9b966"
+
+[update]
+[update.modrinth]
+mod-id = "y7bA0M36"
+version = "p1qmUlVa"

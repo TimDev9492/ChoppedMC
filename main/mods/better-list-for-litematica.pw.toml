@@ -1,0 +1,13 @@
+name = "Better List for Litematica"
+filename = "betterlist-1.5.1+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/53JE9NaZ/versions/k1Gi1vz4/betterlist-1.5.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "4102ef8e158ecd817ba68a731d94094dbb7362b9d375ed32721992b60452746f01a5974b7646a4b259e4f7f83637ba83455b3a0c6b63e1f2d67c0bfc98eb6b06"
+
+[update]
+[update.modrinth]
+mod-id = "53JE9NaZ"
+version = "k1Gi1vz4"

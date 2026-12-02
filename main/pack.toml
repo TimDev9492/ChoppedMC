@@ -1,0 +1,13 @@
+name = "ChoppedMC"
+author = "TimDev9492"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c2f8da0a6bf0da58609cfba9c9534b11ab17d19adc15c76aceca9fa522d918c4"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

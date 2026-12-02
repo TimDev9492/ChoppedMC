@@ -1,0 +1,13 @@
+name = "Better Ping Display Remake"
+filename = "Better-Ping-Display-Remake-Fabric-26.3-.Dappled_Forest.1.6.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/A2QoLvZm/versions/dn4QhBGN/Better-Ping-Display-Remake-Fabric-26.3-.Dappled_Forest.1.6.1.jar"
+hash-format = "sha512"
+hash = "80f54b77fb31fb613fa2de79bce0186ccf3b24af982c564dd7ce24022354386a0f007f2fb66756d3b0520d054d1f745e5aed1dcb168d6c9bc8f3c303895a441f"
+
+[update]
+[update.modrinth]
+mod-id = "A2QoLvZm"
+version = "dn4QhBGN"

@@ -1,0 +1,13 @@
+name = "Palette Placer"
+filename = "palette-placer-1.0.2+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3xZ34eh1/versions/E7xkMrs4/palette-placer-1.0.2%2B26.3.jar"
+hash-format = "sha512"
+hash = "1b4bb360769fb1acf5ded53cdf149f3028cd6d88ad3d29c8d0bfff6da05ad1ffc4877bb83aa139cb46ea0d14173908e67f36fd6bc4a8b28dca8b1b2457480733"
+
+[update]
+[update.modrinth]
+mod-id = "3xZ34eh1"
+version = "E7xkMrs4"
