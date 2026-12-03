@@ -136,6 +136,11 @@ hash = "73a909550654a8863665f08c91430507430c90c1e74dfb31746c193940d411a6"
 metafile = true
 
 [[files]]
+file = "mods/g4mespeed.pw.toml"
+hash = "7b6cba37448b012affd1a030eb5db7ff9b7707fb0aba4006164e926ce2e9a6bd"
+metafile = true
+
+[[files]]
 file = "mods/gamma-utils.pw.toml"
 hash = "e598aebd1433a4c01be105a9e07b642aedc3e62d55cfae63a75612b96dee4319"
 metafile = true
